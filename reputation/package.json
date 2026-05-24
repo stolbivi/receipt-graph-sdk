@@ -1,0 +1,30 @@
+{
+  "name": "@receipt-graph/reputation",
+  "version": "0.0.0",
+  "private": false,
+  "description": "ReceiptGraph trust labels, score inputs, and public reputation rollups.",
+  "type": "module",
+  "sideEffects": false,
+  "license": "UNLICENSED",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "pack:dry": "pnpm pack --dry-run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@receipt-graph/core": "workspace:^"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

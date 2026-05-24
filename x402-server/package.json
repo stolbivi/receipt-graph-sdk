@@ -1,0 +1,83 @@
+{
+  "name": "@receipt-graph/x402-server",
+  "version": "0.0.0",
+  "private": false,
+  "description": "ReceiptGraph middleware, claim, and hook helpers for x402 resource servers.",
+  "type": "module",
+  "sideEffects": false,
+  "license": "UNLICENSED",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./express": {
+      "types": "./dist/express.d.ts",
+      "import": "./dist/express.js"
+    },
+    "./hono": {
+      "types": "./dist/hono.d.ts",
+      "import": "./dist/hono.js"
+    },
+    "./fastify": {
+      "types": "./dist/fastify.d.ts",
+      "import": "./dist/fastify.js"
+    },
+    "./next": {
+      "types": "./dist/next.d.ts",
+      "import": "./dist/next.js"
+    },
+    "./mcp": {
+      "types": "./dist/mcp.d.ts",
+      "import": "./dist/mcp.js"
+    },
+    "./claim": {
+      "types": "./dist/claim.d.ts",
+      "import": "./dist/claim.js"
+    },
+    "./well-known": {
+      "types": "./dist/well-known.d.ts",
+      "import": "./dist/well-known.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts src/express.ts src/hono.ts src/fastify.ts src/next.ts src/mcp.ts src/claim.ts src/well-known.ts --format esm --dts --clean",
+    "pack:dry": "pnpm pack --dry-run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@receipt-graph/api-client": "workspace:^",
+    "@receipt-graph/core": "workspace:^"
+  },
+  "peerDependencies": {
+    "@x402/core": ">=0.0.0",
+    "@x402/express": ">=0.0.0",
+    "@x402/fastify": ">=0.0.0",
+    "@x402/hono": ">=0.0.0",
+    "@x402/next": ">=0.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@x402/core": {
+      "optional": true
+    },
+    "@x402/express": {
+      "optional": true
+    },
+    "@x402/fastify": {
+      "optional": true
+    },
+    "@x402/hono": {
+      "optional": true
+    },
+    "@x402/next": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

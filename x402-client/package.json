@@ -1,0 +1,67 @@
+{
+  "name": "@receipt-graph/x402-client",
+  "version": "0.0.0",
+  "private": false,
+  "description": "ReceiptGraph local evidence collection helpers for x402 clients.",
+  "type": "module",
+  "sideEffects": false,
+  "license": "UNLICENSED",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./fetch": {
+      "types": "./dist/fetch.d.ts",
+      "import": "./dist/fetch.js"
+    },
+    "./axios": {
+      "types": "./dist/axios.d.ts",
+      "import": "./dist/axios.js"
+    },
+    "./core": {
+      "types": "./dist/core.d.ts",
+      "import": "./dist/core.js"
+    },
+    "./buffer": {
+      "types": "./dist/buffer.d.ts",
+      "import": "./dist/buffer.js"
+    },
+    "./mcp": {
+      "types": "./dist/mcp.d.ts",
+      "import": "./dist/mcp.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts src/fetch.ts src/axios.ts src/core.ts src/buffer.ts src/mcp.ts --format esm --dts --clean",
+    "pack:dry": "pnpm pack --dry-run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@receipt-graph/api-client": "workspace:^",
+    "@receipt-graph/core": "workspace:^"
+  },
+  "peerDependencies": {
+    "@x402/axios": ">=0.0.0",
+    "@x402/core": ">=0.0.0",
+    "@x402/fetch": ">=0.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@x402/axios": {
+      "optional": true
+    },
+    "@x402/core": {
+      "optional": true
+    },
+    "@x402/fetch": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

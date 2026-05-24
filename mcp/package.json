@@ -1,0 +1,40 @@
+{
+  "name": "@receipt-graph/mcp",
+  "version": "0.0.0",
+  "private": false,
+  "description": "ReceiptGraph MCP tools for evidence collection, query, reputation, verification, comparison, and inspection.",
+  "type": "module",
+  "sideEffects": false,
+  "license": "UNLICENSED",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "bin": {
+    "receiptgraph-mcp": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./tools": {
+      "types": "./dist/tools.d.ts",
+      "import": "./dist/tools.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts src/tools.ts src/cli.ts --format esm --dts --clean",
+    "pack:dry": "pnpm pack --dry-run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@receipt-graph/api-client": "workspace:^",
+    "@receipt-graph/core": "workspace:^",
+    "@receipt-graph/reputation": "workspace:^",
+    "@receipt-graph/x402-client": "workspace:^"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "@receipt-graph/core",
+  "version": "0.0.0",
+  "private": false,
+  "description": "Shared ReceiptGraph x402 evidence types, proof labels, redaction, and hashing primitives.",
+  "type": "module",
+  "sideEffects": false,
+  "license": "UNLICENSED",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./evidence": {
+      "types": "./dist/evidence.d.ts",
+      "import": "./dist/evidence.js"
+    },
+    "./redaction": {
+      "types": "./dist/redaction.d.ts",
+      "import": "./dist/redaction.js"
+    },
+    "./proof-labels": {
+      "types": "./dist/proof-labels.d.ts",
+      "import": "./dist/proof-labels.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts src/evidence.ts src/redaction.ts src/proof-labels.ts --format esm --dts --clean",
+    "pack:dry": "pnpm pack --dry-run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
