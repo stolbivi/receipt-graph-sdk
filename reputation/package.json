@@ -3,6 +3,11 @@
   "version": "0.0.0",
   "private": false,
   "description": "ReceiptGraph trust labels, score inputs, and public reputation rollups.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stolbivi/receipt-graph-sdk.git",
+    "directory": "packages/reputation"
+  },
   "type": "module",
   "sideEffects": false,
   "license": "UNLICENSED",

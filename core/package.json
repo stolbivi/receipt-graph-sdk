@@ -3,6 +3,11 @@
   "version": "0.0.0",
   "private": false,
   "description": "Shared ReceiptGraph x402 evidence types, proof labels, redaction, and hashing primitives.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stolbivi/receipt-graph-sdk.git",
+    "directory": "packages/core"
+  },
   "type": "module",
   "sideEffects": false,
   "license": "UNLICENSED",

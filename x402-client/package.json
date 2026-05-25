@@ -3,6 +3,11 @@
   "version": "0.0.0",
   "private": false,
   "description": "ReceiptGraph local evidence collection helpers for x402 clients.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stolbivi/receipt-graph-sdk.git",
+    "directory": "packages/x402-client"
+  },
   "type": "module",
   "sideEffects": false,
   "license": "UNLICENSED",

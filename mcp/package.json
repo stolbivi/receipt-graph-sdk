@@ -3,6 +3,11 @@
   "version": "0.0.0",
   "private": false,
   "description": "ReceiptGraph MCP tools for evidence collection, query, reputation, verification, comparison, and inspection.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stolbivi/receipt-graph-sdk.git",
+    "directory": "packages/mcp"
+  },
   "type": "module",
   "sideEffects": false,
   "license": "UNLICENSED",

@@ -3,6 +3,11 @@
   "version": "0.0.0",
   "private": false,
   "description": "ReceiptGraph middleware, claim, and hook helpers for x402 resource servers.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stolbivi/receipt-graph-sdk.git",
+    "directory": "packages/x402-server"
+  },
   "type": "module",
   "sideEffects": false,
   "license": "UNLICENSED",

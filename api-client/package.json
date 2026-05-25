@@ -3,6 +3,11 @@
   "version": "0.0.0",
   "private": false,
   "description": "Typed client for ReceiptGraph evidence ingestion and public proof APIs.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stolbivi/receipt-graph-sdk.git",
+    "directory": "packages/api-client"
+  },
   "type": "module",
   "sideEffects": false,
   "license": "UNLICENSED",
