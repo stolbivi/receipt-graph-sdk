@@ -1,3 +1,5 @@
+import type { RedactionSummary } from "./redaction.js";
+
 export type X402EvidencePhase =
   | "payment-required"
   | "payment-signature"
@@ -5,19 +7,21 @@ export type X402EvidencePhase =
   | "delivery"
   | "extension";
 
-export interface ReceiptGraphEvidenceEnvelope<TPayload = unknown> {
-  phase: X402EvidencePhase;
-  observedAt: string;
-  source: "client" | "server" | "facilitator" | "verifier" | "gateway" | "probe" | "catalog";
-  payload: TPayload;
-}
+export type ReceiptGraphEvidenceSource =
+  | "client"
+  | "server"
+  | "facilitator"
+  | "verifier"
+  | "gateway"
+  | "probe"
+  | "catalog";
 
-export interface PaymentRequirementSummary {
-  scheme: string;
-  network: string;
-  amount: string;
-  asset: string;
-  payTo: string;
-  resource?: string;
-  timeoutSeconds?: number;
+export interface ReceiptGraphEvidenceEnvelope<TPayload = unknown> {
+  schemaVersion: 1;
+  phase: X402EvidencePhase;
+  source: ReceiptGraphEvidenceSource;
+  observedAt: string;
+  receiptId?: string;
+  payload: TPayload;
+  redaction: RedactionSummary;
 }

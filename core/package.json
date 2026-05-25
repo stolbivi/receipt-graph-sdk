@@ -19,17 +19,33 @@
       "types": "./dist/evidence.d.ts",
       "import": "./dist/evidence.js"
     },
-    "./redaction": {
-      "types": "./dist/redaction.d.ts",
-      "import": "./dist/redaction.js"
+    "./extensions": {
+      "types": "./dist/extensions.d.ts",
+      "import": "./dist/extensions.js"
     },
     "./proof-labels": {
       "types": "./dist/proof-labels.d.ts",
       "import": "./dist/proof-labels.js"
+    },
+    "./proof-report": {
+      "types": "./dist/proof-report.d.ts",
+      "import": "./dist/proof-report.js"
+    },
+    "./receipt-projection": {
+      "types": "./dist/receipt-projection.d.ts",
+      "import": "./dist/receipt-projection.js"
+    },
+    "./redaction": {
+      "types": "./dist/redaction.d.ts",
+      "import": "./dist/redaction.js"
+    },
+    "./x402-artifacts": {
+      "types": "./dist/x402-artifacts.d.ts",
+      "import": "./dist/x402-artifacts.js"
     }
   },
   "scripts": {
-    "build": "tsup src/index.ts src/evidence.ts src/redaction.ts src/proof-labels.ts --format esm --dts --clean",
+    "build": "tsup src/index.ts src/evidence.ts src/extensions.ts src/proof-labels.ts src/proof-report.ts src/receipt-projection.ts src/redaction.ts src/x402-artifacts.ts --format esm --dts --clean",
     "pack:dry": "pnpm pack --dry-run",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
